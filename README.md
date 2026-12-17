@@ -1,10 +1,12 @@
 
 <p align="center">
-  <img
-    src="./assets/cover.png"
-    alt="Sabbir Hossen — Natural Language Processing, Computer Vision, and Multimodal AI"
-    width="100%"
-  />
+  <a href="https://www.sabbir-hossen.com/">
+    <img
+      src="./assets/cover.gif"
+      alt="Sabbir Hossen — Natural Language Processing, Computer Vision, and Multimodal AI"
+      width="100%"
+    />
+  </a>
 </p>
 
 <!--
